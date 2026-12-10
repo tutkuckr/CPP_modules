@@ -6,7 +6,7 @@
 /*   By: tutku <tutku@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 16:21:36 by tutku             #+#    #+#             */
-/*   Updated: 2026/12/10 23:51:49 by tutku            ###   ########.fr       */
+/*   Updated: 2026/12/11 00:25:28 by tutku            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -122,6 +122,7 @@ int main()
 	testStackOperations();
 	testIterator();
 	testStringStack();
+
 	return 0;
 }
 

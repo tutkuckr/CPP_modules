@@ -6,7 +6,7 @@
 /*   By: tutku <tutku@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 16:21:47 by tutku             #+#    #+#             */
-/*   Updated: 2026/12/10 23:09:02 by tutku            ###   ########.fr       */
+/*   Updated: 2026/12/11 00:18:21 by tutku            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,6 +34,14 @@ class MutantStack : public std::stack<T>
 };
 
 #include "MutantStack.tpp"
+#define RESET "\033[0m"
+#define YELLOW "\033[33m"
+#define GREEN "\033[1;32m"
+#define RED "\033[31m"
+#define PINK "\033[95m"
+#define CYAN "\033[36m"
+#define PURPLE "\033[35m"
+#define BLUE "\033[34m"
 #endif
 
 /*
