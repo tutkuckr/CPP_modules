@@ -6,7 +6,7 @@
 /*   By: tutku <tutku@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 16:21:47 by tutku             #+#    #+#             */
-/*   Updated: 2026/12/07 23:55:55 by tutku            ###   ########.fr       */
+/*   Updated: 2026/12/10 23:09:02 by tutku            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,10 +27,10 @@ class MutantStack : public std::stack<T>
 		MutantStack &operator=(const MutantStack &other);
 		~MutantStack();
 
-		typedef typename std::deque<T>::iterator it;
+		typedef typename std::deque<T>::iterator iterator;
 
-		it begin();
-		it end();
+		iterator begin();
+		iterator end();
 };
 
 #include "MutantStack.tpp"

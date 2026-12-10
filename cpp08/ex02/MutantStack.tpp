@@ -6,7 +6,7 @@
 /*   By: tutku <tutku@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 22:56:26 by tutku             #+#    #+#             */
-/*   Updated: 2026/12/07 23:56:34 by tutku            ###   ########.fr       */
+/*   Updated: 2026/12/10 23:08:11 by tutku            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,13 +36,13 @@ MutantStack<T>::~MutantStack()
 }
 
 template <typename T>
-typename MutantStack<T>::it MutantStack<T>::begin()
+typename MutantStack<T>::iterator MutantStack<T>::begin()
 {
 	return (this->c.begin());
 }
 
 template <typename T>
-typename MutantStack<T>::it MutantStack<T>::end()
+typename MutantStack<T>::iterator MutantStack<T>::end()
 {
 	return (this->c.end());
 }
